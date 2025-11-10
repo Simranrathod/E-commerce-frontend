@@ -1,0 +1,158 @@
+/* =============================
+   🌐 PRODUCT LIST PAGE STYLING
+   Matches Blue + White Theme
+============================= */
+
+/* 📦 Page Layout */
+.container {
+  background: #f8fbff;
+  padding: 2.5rem 3rem;
+  border-radius: 18px;
+  box-shadow: 0 0 20px rgba(0, 64, 128, 0.05);
+}
+
+/* 📋 Page Heading */
+h2 {
+  font-weight: 700;
+  color: #0d47a1;
+  letter-spacing: 0.6px;
+}
+
+.toggle-btn {
+  background: linear-gradient(135deg, #1e88e5, #1565c0);
+  color: #fff !important;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+  background: linear-gradient(135deg, #1976d2, #0d47a1);
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(21, 101, 192, 0.3);
+}
+
+/* 🧾 Table Styling */
+.table {
+  background-color: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0px 5px 18px rgba(13, 71, 161, 0.08);
+}
+
+.table thead {
+  background: linear-gradient(135deg, #1e88e5, #0d47a1);
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.table th,
+.table td {
+  vertical-align: middle;
+  text-align: center;
+  padding: 14px;
+}
+
+/* 🎨 Product Image */
+.table img {
+  width: 65px;
+  height: 65px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid #e3f2fd;
+  transition: all 0.3s ease;
+}
+
+.table img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(30, 136, 229, 0.3);
+}
+
+/* ✨ Table Hover Row */
+.table-hover tbody tr:hover {
+  background-color: #e3f2fd;
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}
+
+/* 💙 Buttons in Table */
+.btn-warning {
+  background-color: #42a5f5 !important;
+  color: white !important;
+  border: none !important;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 6px 14px;
+  transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+  background-color: #1e88e5 !important;
+  box-shadow: 0 3px 8px rgba(30, 136, 229, 0.3);
+}
+
+.btn-danger {
+  background-color: #e53935 !important;
+  border: none !important;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 6px 14px;
+  transition: all 0.3s ease;
+}
+
+.btn-danger:hover {
+  background-color: #c62828 !important;
+  box-shadow: 0 3px 8px rgba(229, 57, 53, 0.3);
+}
+
+/* 🧠 Product Details (Description Tooltip) */
+td:nth-child(2) {
+  font-weight: 600;
+  color: #0d47a1;
+}
+
+td {
+  color: #333;
+  font-size: 15px;
+}
+
+td:hover {
+  color: #1565c0;
+}
+
+/* 🧩 Empty Table State */
+td[colspan="8"] {
+  color: #607d8b;
+  background-color: #f1f8ff;
+  font-weight: 500;
+}
+
+/* 📱 Responsive View */
+@media (max-width: 768px) {
+  .container {
+    padding: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .table img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .btn-warning,
+  .btn-danger {
+    font-size: 13px;
+    padding: 5px 10px;
+  }
+
+  .toggle-btn {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+}

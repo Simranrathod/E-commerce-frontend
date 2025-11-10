@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: #0078d7;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Nav links */
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* 🔥 Hover background on links */
+.nav-links a:hover {
+  background-color: #005fa3;
+  color: #ffe500;
+  text-decoration: none;
+}
+
+/* 🛒 Cart Button */
+.cart-btn {
+  background: transparent;
+  border: 2px solid white;
+  border-radius: 50%;
+  padding: 8px 10px;
+  margin-left: 20px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* 🧿 Hover background on cart button */
+.cart-btn:hover {
+  background-color: #005fa3;
+  border-color: #ffe500;
+  transform: scale(1.1);
+}
+
+/* Cart icon color */
+.cart-btn i {
+  color: white;
+  font-size: 16px;
+}
+
+/* Small count badge */
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: #ffe500;
+  color: #0078d7;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+}

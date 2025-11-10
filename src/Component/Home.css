@@ -1,0 +1,12 @@
+/* Home.css */
+.home-container {
+  text-align: center;
+  margin-top: 80px;
+}
+.home-container h1 {
+  color: #0078d7;
+}
+.home-container p {
+  color: #333;
+  font-size: 18px;
+}

@@ -1,0 +1,209 @@
+/* ---------- General Layout ---------- */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+.empty-msg {
+  text-align: center;
+  margin-top: 100px;
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #6c757d;
+}
+
+/* ---------- Cart Item ---------- */
+.cart-item {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  margin: 15px auto;
+  padding: 15px 20px;
+  width: 80%;
+  max-width: 800px;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cart-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Product Image ---------- */
+.cart-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-right: 20px;
+}
+
+/* ---------- Product Info ---------- */
+.cart-details {
+  flex: 1;
+}
+
+.cart-details h4 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.cart-details small {
+  display: block;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.cart-price {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+/* ---------- Buttons ---------- */
+.cart-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cart-actions button {
+  background-color: #343a40;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.cart-actions button:hover {
+  background-color: #212529;
+  transform: scale(1.05);
+}
+
+.qty {
+  font-weight: 600;
+  color: #333;
+}
+
+/* ---------- Remove Button ---------- */
+.remove-btn {
+  background-color: #dc3545;
+  padding: 6px 12px;
+}
+
+.remove-btn:hover {
+  background-color: #c82333;
+}
+
+/* ---------- Total Section ---------- */
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #007bff;
+  color: #fff;
+  width: 80%;
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.cart-total span:last-child {
+  font-size: 1.3rem;
+  color: #ffc107;
+}
+/* ===== Checkout Section (Blue + White Theme) ===== */
+.checkout-section {
+  background-color: #ffffff;
+  border: 1px solid #d0e3ff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 64, 128, 0.15);
+  padding: 25px;
+  margin: 40px auto;
+  text-align: center;
+  max-width: 500px;
+  transition: all 0.3s ease;
+}
+
+.checkout-section:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 64, 128, 0.25);
+}
+
+/* ===== Total Price Text ===== */
+.checkout-total {
+  font-size: 18px;
+  font-weight: 600;
+  color: #003366; /* deep navy */
+  margin-bottom: 20px;
+}
+
+.checkout-total span {
+  color: #007bff; /* primary blue */
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  border: none;
+  outline: none;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 10px 22px;
+  margin: 10px;
+  transition: all 0.3s ease;
+}
+
+/* Primary order button */
+.order-btn {
+  background-color: #007bff;
+  color: #fff;
+  box-shadow: 0 3px 6px rgba(0, 64, 128, 0.25);
+}
+
+.order-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Back button */
+.back-btn {
+  background-color: #ffffff;
+  color: #007bff;
+  border: 2px solid #007bff;
+}
+
+.back-btn:hover {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .checkout-section {
+    max-width: 90%;
+    padding: 20px;
+  }
+
+  .checkout-total {
+    font-size: 16px;
+  }
+
+  .btn {
+    padding: 8px 16px;
+  }
+}

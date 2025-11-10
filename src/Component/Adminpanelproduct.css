@@ -1,0 +1,129 @@
+/* 🌐 Overall Page Styling */
+.container {
+  background: #f8fbff; /* light blue-tinted white */
+  padding: 2.5rem 3rem;
+  border-radius: 18px;
+  box-shadow: 0 0 20px rgba(0, 64, 128, 0.05);
+}
+
+/* 🧭 Header Section */
+h2 {
+  font-weight: 700;
+  color: #0d47a1; /* dark navy-blue accent */
+  letter-spacing: 0.6px;
+}
+
+.toggle-btn {
+  background: linear-gradient(135deg, #1e88e5, #1565c0);
+  color: #fff !important;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+  background: linear-gradient(135deg, #1976d2, #0d47a1);
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(21, 101, 192, 0.3);
+}
+
+/* 🧾 Form Section */
+.form-section {
+  background-color: #fff;
+  border: 1px solid #e3f2fd;
+  box-shadow: 0px 4px 12px rgba(21, 101, 192, 0.08);
+  border-radius: 14px;
+  transition: all 0.3s ease;
+}
+
+.form-section:hover {
+  box-shadow: 0px 6px 18px rgba(21, 101, 192, 0.15);
+}
+
+/* 🧠 Headings */
+h4 {
+  color: #1976d2;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+/* 🪶 Input Fields */
+.form-control {
+  border: 1px solid #bbdefb;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background-color: #f9fcff;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+.form-control:focus {
+  border-color: #42a5f5;
+  box-shadow: 0 0 6px rgba(66, 165, 245, 0.4);
+  background-color: #fff;
+}
+
+/* ✍️ Textarea */
+textarea.form-control {
+  min-height: 110px;
+  resize: none;
+}
+
+/* 🚀 Add Product Button */
+.btn-primary {
+  background: linear-gradient(135deg, #42a5f5, #1e88e5);
+  border: none;
+  padding: 12px 35px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  color: white;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #1e88e5, #0d47a1);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(13, 71, 161, 0.25);
+}
+
+/* 🎀 Label Styling (optional future addition) */
+label {
+  color: #0d47a1;
+  font-weight: 500;
+}
+
+/* 💫 Smooth Form Inputs Transition */
+input::placeholder,
+textarea::placeholder {
+  color: #9eb8d3;
+  opacity: 1;
+  font-size: 14px;
+}
+
+/* 📱 Responsive Adjustments */
+@media (max-width: 768px) {
+  .container {
+    padding: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .toggle-btn {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  .btn-primary {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+  }
+}
