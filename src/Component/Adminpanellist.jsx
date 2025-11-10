@@ -9,7 +9,7 @@ const ProductList = () => {
 
   const getProducts = async () => {
     try {
-      const res = await axios.get("http://localhost:8067/getProduct");
+      const res = await axios.get("https://e-commerce-backend-x40i.onrender.com/getProduct");
       setProducts(res.data);
     } catch (err) {
       console.error(err);
